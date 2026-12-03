@@ -22,6 +22,7 @@ This module introduces organic and regenerative farming concepts within the MOFi
 ## Learning Areas
 
 - Principles of organic farming
+- Choosing crops that suit your county and agro-ecological zone
 - Soil fertility and composting
 - Crop rotation and biodiversity
 - Ecological pest and disease management
@@ -29,6 +30,18 @@ This module introduces organic and regenerative farming concepts within the MOFi
 - Farm records and digital traceability
 - Climate-smart and regenerative agriculture
 - Market access for farmers and MSMEs
+
+## Learning Resource: Kenya Crop Suitability Database
+
+The [Kenya Crop Suitability Database](https://github.com/joechoka/Kenya-Crop-Suitability-Database) rates 194 crops, trees, herbs and ornamental plants for all 47 counties. Each rating is Suitable, Marginal, Irrigation only or Controlled environment, and is based on agro-ecological zones. It supports the learning area on crop choice and on crop rotation and biodiversity.
+
+**Exercise: plan a diverse organic farm in Vihiga**
+
+1. Open the [crop list](https://github.com/joechoka/Kenya-Crop-Suitability-Database/blob/main/data/crop_list.csv) and find the crops rated suitable in Vihiga.
+2. Pick one crop from each of three categories, for example a pulse, a vegetable and a fodder crop, to build a rotation.
+3. Check which neighbouring counties also suit your main cash crop. Those counties are your competitors, and also your partners when a buyer needs bulk supply.
+
+Ratings are a first screen. Confirm them with your local extension officer before planting.
 
 ## Target Learners
 
